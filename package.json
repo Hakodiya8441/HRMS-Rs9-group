@@ -34,7 +34,7 @@
     "mysql2": "^3.26.5",
     "next": "^16.5.2",
     "next-auth": "^4.24.14",
-    "nodemailer": "^9.1.1",
+    "nodemailer": "^10.6.7",
     "qrcode": "^1.5.4",
     "radix-ui": "^1.6.7",
     "react": "^18",
@@ -49,8 +49,51 @@
     "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
   },
   "overrides": {
-    "brace-expansion": "^2.0.1",
-    "glob": "^10.5.0",
+    "@babel/core": {
+      "semver": "^6.3.2"
+    },
+    "@babel/helper-compilation-targets": {
+      "semver": "^6.3.2"
+    },
+    "@babel/helper-create-class-features-plugin": {
+      "semver": "^6.3.2"
+    },
+    "@hono/node-server": "^2.1.13",
+    "@modelcontextprotocol/sdk": "^1.32.0",
+    "@ts-morph/common": {
+      "minimatch": "^11.0.8"
+    },
+    "@typescript-eslint/typescript-estree": {
+      "minimatch": "^11.0.8"
+    },
+    "body-parser": "^2.4.0",
+    "brace-expansion": "^2.1.6",
+    "browserslist": "^4.28.7",
+    "cross-spawn": "^7.1.1",
+    "dompurify": "^3.5.0",
+    "eslint-plugin-import": {
+      "semver": "^6.3.2"
+    },
+    "eslint-plugin-react": {
+      "semver": "^6.3.2"
+    },
+    "express-rate-limit": "^8.7.5",
+    "fast-uri": "^3.1.7",
+    "flatted": "^3.5.0",
+    "glob": {
+      ".": "^14.0.6",
+      "minimatch": "^11.0.8"
+    },
+    "hono": "^4.13.27",
+    "js-yaml": "^4.3.3",
+    "node-exports-info": {
+      "semver": "^6.3.2"
+    },
+    "proxy-addr": "^2.0.8",
+    "source-map-js": "^1.2.2",
+    "systeminformation": "^5.33.16",
+    "undici": "^7.30.4",
+    "zod": "^4.6.6",
     "uuid": "^11.1.1",
     "postcss": "^8.5.18"
   },
